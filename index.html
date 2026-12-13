@@ -10,25 +10,26 @@
 <meta name="theme-color" content="#f2ede3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
     --paper:#f2ede3;
     --paper-2:#ebe4d6;
     --card:#f8f5ee;
     --ink:#1b2433;
-    --blue:#2b4c8c;
-    --blue-2:#5f7fb8;
+    --blue:#0048d8;
+    --blue-2:#4f8df7;
     --wash:#dfe5ee;
-    --red:#c8553d;
+    --red:#fd1e00;
     --mute:#6d7079;
     --line:rgba(27,36,51,.13);
-    --serif:'Instrument Serif',Georgia,serif;
-    --sans:'Inter Tight',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+    --serif:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+    --sans:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
     --mono:'IBM Plex Mono',ui-monospace,monospace;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
+  em{font-style:normal}
   body{
     background:var(--paper);color:var(--ink);font-family:var(--sans);
     font-size:17px;line-height:1.6;font-weight:400;overflow-x:hidden;
@@ -55,7 +56,7 @@
     border:1px solid var(--line);box-shadow:0 8px 30px -12px rgba(27,36,51,.18);
     font-size:14px;
   }
-  .logo{font-family:var(--serif);font-size:24px;font-style:italic;line-height:1;letter-spacing:-.01em}
+  .logo{font-family:var(--sans);font-size:19px;font-weight:600;line-height:1;letter-spacing:-.03em}
   .logo span{color:var(--red)}
   nav ul{display:flex;gap:26px;list-style:none;color:var(--mute)}
   nav ul a:hover{color:var(--ink)}
@@ -74,12 +75,12 @@
   }
   .hero-inner{position:relative;z-index:2;max-width:640px}
   h1{
-    font-family:var(--serif);font-weight:400;
-    font-size:clamp(68px,10vw,156px);line-height:.92;letter-spacing:-.035em;
+    font-family:var(--serif);font-weight:600;
+    font-size:clamp(60px,8.6vw,136px);line-height:.95;letter-spacing:-.055em;
     margin:22px 0 30px;
   }
   h1 em{color:var(--blue)}
-  .hero p.sub{font-size:clamp(18px,1.5vw,21px);color:#3b4250;max-width:500px;font-weight:300}
+  .hero p.sub{font-size:clamp(18px,1.5vw,21px);color:#3b4250;max-width:500px;font-weight:400;letter-spacing:-.01em}
   .hero p.sub strong{font-weight:500;color:var(--ink)}
   .btns{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
   .btn{font-size:15px;font-weight:500;padding:14px 24px;border-radius:999px;transition:all .3s cubic-bezier(.2,.7,.2,1);border:1px solid var(--line);display:inline-flex;gap:8px;align-items:center}
@@ -103,7 +104,7 @@
   /* sections */
   section{padding:clamp(90px,12vw,170px) clamp(22px,5vw,80px)}
   .sec-head{display:grid;grid-template-columns:1fr auto;align-items:end;gap:20px;margin-bottom:60px;padding-bottom:22px;border-bottom:1px solid var(--line)}
-  .sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(48px,6.5vw,96px);letter-spacing:-.03em;line-height:.95}
+  .sec-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(40px,5.4vw,80px);letter-spacing:-.05em;line-height:.95}
   .sec-head h2 em{color:var(--blue)}
 
   /* work */
@@ -123,7 +124,7 @@
   .media svg{position:absolute;inset:0;width:100%;height:100%;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
   .body{padding:28px 30px 32px;display:flex;flex-direction:column;gap:12px;flex:1}
   .body .label{margin-bottom:2px}
-  .body h3{font-family:var(--serif);font-weight:400;font-size:clamp(30px,2.8vw,40px);letter-spacing:-.02em;line-height:1.05;display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+  .body h3{font-family:var(--serif);font-weight:600;font-size:clamp(24px,2.2vw,30px);letter-spacing:-.035em;line-height:1.05;display:flex;justify-content:space-between;align-items:baseline;gap:16px}
   .body h3 .arrow{font-family:var(--sans);font-size:20px;color:var(--blue);transition:transform .4s}
   .card:hover .arrow{transform:translateX(5px)}
   .body p{color:#4a505c;font-size:16px;font-weight:300}
@@ -132,7 +133,7 @@
   .chips li{list-style:none;font-size:12.5px;color:var(--ink);background:var(--paper);padding:5px 12px;border-radius:99px;border:1px solid var(--line)}
   .card.feature .body{display:grid;grid-template-columns:1.1fr 1fr;gap:14px 56px;padding:36px 40px 40px}
   .card.feature .body .label,.card.feature .body h3{grid-column:1/-1}
-  .card.feature .body h3{font-size:clamp(44px,5vw,72px)}
+  .card.feature .body h3{font-size:clamp(36px,4vw,56px);letter-spacing:-.05em}
   @media (max-width:860px){
     .grid{grid-template-columns:1fr}
     .card.feature .body{grid-template-columns:1fr;padding:28px 30px 32px}
@@ -141,14 +142,14 @@
 
   /* about */
   .about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,120px);align-items:start}
-  .about .lead{font-family:var(--serif);font-size:clamp(34px,3.6vw,54px);line-height:1.1;letter-spacing:-.02em;margin-top:22px}
+  .about .lead{font-family:var(--serif);font-weight:500;font-size:clamp(28px,2.8vw,42px);line-height:1.15;letter-spacing:-.04em;margin-top:22px}
   .about .lead em{color:var(--blue)}
   .about .copy{padding-top:40px}
   .about .copy p{color:#4a505c;margin-bottom:18px;font-weight:300;font-size:18px}
   .about .copy p strong{color:var(--ink);font-weight:500}
   .stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;border-top:1px solid var(--line)}
   .stats div{padding:24px 0 0}
-  .stats b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(46px,4.6vw,68px);line-height:1;letter-spacing:-.03em;color:var(--blue)}
+  .stats b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(40px,4vw,58px);line-height:1;letter-spacing:-.05em;color:var(--blue)}
   .stats span{font-size:13px;color:var(--mute)}
   @media (max-width:860px){.about{grid-template-columns:1fr}.about .copy{padding-top:0}}
 
@@ -158,7 +159,7 @@
   .spec-row:nth-child(odd){padding-right:40px}
   .spec-row:nth-child(even){padding-left:40px;border-left:1px solid var(--line)}
   .spec-row .k{font-family:var(--mono);font-size:12px;color:var(--red);padding-top:6px}
-  .spec-row h4{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1;margin-bottom:6px}
+  .spec-row h4{font-family:var(--serif);font-weight:600;font-size:22px;letter-spacing:-.03em;line-height:1.1;margin-bottom:6px}
   .spec-row p{color:#4a505c;font-weight:300}
   @media (max-width:860px){
     .spec{grid-template-columns:1fr}
@@ -168,7 +169,7 @@
   /* contact */
   .contact{text-align:center;position:relative}
   .contact .label{display:block;margin-bottom:26px}
-  .contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(54px,8vw,128px);line-height:.95;letter-spacing:-.035em}
+  .contact h2{font-family:var(--serif);font-weight:600;font-size:clamp(46px,7vw,112px);line-height:.98;letter-spacing:-.055em}
   .contact h2 em{color:var(--blue)}
   .mail{
     display:inline-block;margin-top:34px;font-size:clamp(18px,2vw,26px);font-weight:400;
@@ -186,7 +187,7 @@
   footer div:last-child{border-right:0}
   footer .label{font-size:10px;display:block;margin-bottom:4px}
   footer span.v{font-size:14px}
-  footer .big{font-family:var(--serif);font-size:30px;font-style:italic;line-height:1}
+  footer .big{font-family:var(--sans);font-size:24px;font-weight:600;letter-spacing:-.04em;line-height:1}
   @media (max-width:760px){footer{grid-template-columns:1fr 1fr}footer div:first-child{grid-column:1/-1;border-right:0;border-bottom:1px solid var(--line)}footer div{border-bottom:1px solid var(--line)}}
 
   /* reveal */
@@ -276,7 +277,7 @@
             </g>
           </g>
           <text x="630" y="502" text-anchor="middle" style="font-family:'IBM Plex Mono',monospace" font-size="11" letter-spacing="3" fill="#2b4c8c">ARENA · HEX PLAN · NTS</text>
-          <text x="80" y="110" style="font-family:'Instrument Serif',Georgia,serif;font-style:italic" font-size="92" fill="#1b2433">Amalgam</text>
+          <text x="80" y="110" style="font-family:'Inter',system-ui,sans-serif;font-weight:600;letter-spacing:-4px" font-size="78" fill="#1b2433">Amalgam</text>
           <text x="84" y="142" style="font-family:'IBM Plex Mono',monospace" font-size="12" letter-spacing="3" fill="#c8553d">FPS ROGUELIKE · TRIPLEKILL INTERACTIVE</text>
           <circle cx="630" cy="260" r="5" fill="#c8553d"/>
         </svg>
@@ -426,7 +427,7 @@
         <svg viewBox="0 0 600 450" preserveAspectRatio="xMidYMid slice">
           <rect width="600" height="450" fill="url(#g1)"/>
           <g fill="none" stroke="#2b4c8c" stroke-opacity=".5" stroke-dasharray="6 6"><rect x="150" y="110" width="300" height="230" rx="6"/></g>
-          <text x="300" y="232" text-anchor="middle" style="font-family:'Instrument Serif',Georgia,serif;font-style:italic" font-size="40" fill="#2b4c8c">next sketch</text>
+          <text x="300" y="232" text-anchor="middle" style="font-family:'Inter',system-ui,sans-serif;font-weight:500;letter-spacing:-1px" font-size="28" fill="#2b4c8c">next sketch</text>
         </svg>
       </div>
       <div class="body">
